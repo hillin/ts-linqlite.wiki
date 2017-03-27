@@ -1,25 +1,25 @@
-.NET Linq Method | overload | ts-linqlite Equivalent | `Comments`
+.NET Linq Method | overload | ts-linqlite Equivalent | Comments
 -----------------|----------|------------------------|----------------------------
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__1_System_Collections_Generic_IEnumerable___0__System_Func___0___0___0__) |  | `aggregate`
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__2_System_Collections_Generic_IEnumerable___0____1_System_Func___1___0___1__) | with seed | `aggregateWithSeed`
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__3_System_Collections_Generic_IEnumerable___0____1_System_Func___1___0___1__System_Func___1___2__) | with seed and result selector | n/a 
-[`All`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_All__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) |  | `all`
-[`Any`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Any__1_System_Collections_Generic_IEnumerable___0__) | +1 overload | `any`
+[`All`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_All__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) |  | `all` | [5]
+[`Any`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Any__1_System_Collections_Generic_IEnumerable___0__) | +1 overload | `any` | [5]
 [`Append`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Append__1_System_Collections_Generic_IEnumerable___0____0_) |  | `append`
-[`AsEnumerable`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_AsEnumerable__1_System_Collections_Generic_IEnumerable___0__) |  | n/a
+[`AsEnumerable`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_AsEnumerable__1_System_Collections_Generic_IEnumerable___0__) |  | n/a | [6]
 [`Average`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Average_System_Collections_Generic_IEnumerable_System_Decimal__) | +19 reloads | `average`
-[`Cast`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Cast__1_System_Collections_IEnumerable_) |  | `assertType`
+[`Cast`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Cast__1_System_Collections_IEnumerable_) |  | `assertType` | [7]
 [`Concat`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Concat__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) |  | `concat`
 [`Contains`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Contains__1_System_Collections_Generic_IEnumerable___0____0_) | +1 overload | `contains`
 [`Count`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Count__1_System_Collections_Generic_IEnumerable___0__) | +1 overload | `count`
-[`DefaultIfEmpty`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_DefaultIfEmpty__1_System_Collections_Generic_IEnumerable___0__) |  | `undefinedIfEmpty`
+[`DefaultIfEmpty`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_DefaultIfEmpty__1_System_Collections_Generic_IEnumerable___0__) |  | `undefinedIfEmpty` | [8]
 [`DefaultIfEmpty`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_DefaultIfEmpty__1_System_Collections_Generic_IEnumerable___0____0_) | with default value | `defaultIfEmpty`
 [`Distinct`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Distinct__1_System_Collections_Generic_IEnumerable___0__) | +1 overload | `distinct`, `distinctHash` | [1]
 [`ElementAt`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ElementAt__1_System_Collections_Generic_IEnumerable___0__System_Int32_) |  | `elementAt`
-[`ElementAtOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ElementAtOrDefault__1_System_Collections_Generic_IEnumerable___0__System_Int32_) |  | `elementAtOrUndefined`
+[`ElementAtOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ElementAtOrDefault__1_System_Collections_Generic_IEnumerable___0__System_Int32_) |  | `elementAtOrUndefined` | [8]
 [`Except`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Except__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) | +1 overload  | `except`, `exceptHash` | [1]
 [`First`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_First__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `first`
-[`FirstOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_FirstOrDefault__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `firstrOrUndefined`
+[`FirstOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_FirstOrDefault__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `firstrOrUndefined` | [8]
 [`GroupBy`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_GroupBy__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) |  | `groupBy`, `groupByHash` | [1]
 [`GroupBy`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_GroupBy__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__System_Collections_Generic_IEqualityComparer___1__) | with key equality comparer | `groupBy`
 [`GroupBy`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_GroupBy__3_System_Collections_Generic_IEnumerable___0__System_Func___0___1__System_Func___0___2__) | with element selector | `groupBy`, `groupByHash` | [1]
@@ -29,7 +29,7 @@
 [`Intersect`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Intersect__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) | +1 overload  | `intersect`
 [`Join`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Join__4_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___1__System_Func___0___2__System_Func___1___2__System_Func___0___1___3__) | +1 overload  | `join`
 [`Last`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Last__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `last` | [2]
-[`LastOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_LastOrDefault__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `lastOrUndefined` | [2]
+[`LastOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_LastOrDefault__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `lastOrUndefined` | [2] [8]
 [`LongCount`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_LongCount__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `count`
 [`Max`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Max_System_Collections_Generic_IEnumerable_System_Decimal__) | +21 overloads | `max`
 [`Min`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Min_System_Collections_Generic_IEnumerable_System_Decimal__) | +21 overloads | `min`
@@ -42,7 +42,7 @@
 [`SelectMany`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_SelectMany__2_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Collections_Generic_IEnumerable___1___) | +3 overloads | `selectMany`
 [`SequenceEqual`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_SequenceEqual__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) | +1 overload  | `sequenceEqual`
 [`Single`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Single__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `single`
-[`SingleOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_SingleOrDefault__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `singleOrUndefined`
+[`SingleOrDefault`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_SingleOrDefault__1_System_Collections_Generic_IEnumerable___0__) | +1 overload  | `singleOrUndefined` | [8]
 [`Skip`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Skip__1_System_Collections_Generic_IEnumerable___0__System_Int32_) |  | `skip`
 [`SkipWhile`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_SkipWhile__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) | +1 overload  | `skipWhile`
 [`Sum`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Sum_System_Collections_Generic_IEnumerable_System_Decimal__) | +19 overloads | `sum`
@@ -66,3 +66,11 @@
 [3]: Unlike .NET's `OfType`, ts-linqlite's `ofType` requires the constructor function of target type to be passed in, in order to determine elements' type.
 
 [4]: Due to limitation of implementation, unlike .NET's counter part, `toMap` and `toLookup` accepts only string keys.
+
+[5]: Unlike .NET's Linq API, `all` and `any` also provide element index in the predicate function.
+
+[6]: Make no sense in Typescript.
+
+[7]: As cast is actually type assertion in Typescript, this API is also named `assertType` rather than `cast`.
+
+[8]: These methods return `undefined` when corresponding action fails,  rather than `default(T)` in .NET Linq API.
