@@ -1,3 +1,5 @@
+# .NET Linq APIs #
+
 .NET Linq Method | overload | ts-linqlite Equivalent | Comments
 -----------------|----------|------------------------|----------------------------
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__1_System_Collections_Generic_IEnumerable___0__System_Func___0___0___0__) |  | `aggregate`
@@ -58,6 +60,14 @@
 [`Where`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Where__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) | +1 overload  | `where`
 [`Zip`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Zip__3_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___1__System_Func___0___1___2__) |  | `zip`
 
+# Additional APIs #
+
+ts-linqlite Method | .NET Equivalent | Comments
+-------------------|-----------------|----------------------------
+`ISequence<T>.foreach` | [`List<T>.ForEach`](https://docs.microsoft.com/en-us/dotnet/core/api/system.collections.generic.list-1#System_Collections_Generic_List_1_ForEach_System_Action__0__) | [9]
+`withMin` | n/a |
+`withMax` | n/a |
+
 # Comments
 [1]: A variant with a `-Hash` post-fix is also provided, which use a `Hash<T>` to calculate the hash values, instead of using a `EqualityComparer<T>`. The hash variant is generally faster than the comparer variant.
 
@@ -74,3 +84,5 @@
 [7]: As cast is actually type assertion in Typescript, this API is also named `assertType` rather than `cast`.
 
 [8]: These methods return `undefined` when corresponding action fails,  rather than `default(T)` in .NET Linq API.
+
+[9]: This method is added because Javascript's array has it too, although it is denied in .NET Framework's `Enumerable` class because [Eric Lippert publicly againsts it](https://blogs.msdn.microsoft.com/ericlippert/2009/05/18/foreach-vs-foreach/).
