@@ -9,7 +9,7 @@
 [`Any`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Any__1_System_Collections_Generic_IEnumerable___0__) | +1 overload | `any` | [5]
 [`Append`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Append__1_System_Collections_Generic_IEnumerable___0____0_) |  | `append`
 [`AsEnumerable`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_AsEnumerable__1_System_Collections_Generic_IEnumerable___0__) |  | n/a | [6]
-[`Average`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Average_System_Collections_Generic_IEnumerable_System_Decimal__) | +19 reloads | `average`
+[`Average`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Average_System_Collections_Generic_IEnumerable_System_Decimal__) | +19 overloads | `average`
 [`Cast`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Cast__1_System_Collections_IEnumerable_) |  | `assertType` | [7]
 [`Concat`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Concat__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) |  | `concat`
 [`Contains`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Contains__1_System_Collections_Generic_IEnumerable___0____0_) | +1 overload | `contains`
@@ -53,9 +53,9 @@
 [`ThenBy`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ThenBy__2_System_Linq_IOrderedEnumerable___0__System_Func___0___1__) | +1 overload  | `thenBy`
 [`ThenByDescending`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ThenByDescending__2_System_Linq_IOrderedEnumerable___0__System_Func___0___1__) | +1 overload  | `thenByDescending`
 [`ToArray`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToArray__1_System_Collections_Generic_IEnumerable___0__) |  | `toArray`
-[`ToDictionary`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToDictionary__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +3 overload  | `toMap` | [4]
-[`ToList`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToList__1_System_Collections_Generic_IEnumerable___0__) |  | n/a
-[`ToLookup`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToLookup__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +3 overload  | `toLookup` | [4]
+[`ToDictionary`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToDictionary__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +3 overloads | `toMap` | [4]
+[`ToList`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToList__1_System_Collections_Generic_IEnumerable___0__) |  | `toArray`
+[`ToLookup`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_ToLookup__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +3 overloads | `toLookup` | [4]
 [`Union`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Union__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) | +1 overload  | `union`
 [`Where`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Where__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) | +1 overload  | `where`
 [`Zip`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Zip__3_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___1__System_Func___0___1___2__) |  | `zip`
@@ -69,15 +69,15 @@ ts-linqlite Method | .NET Equivalent | Comments
 `withMax` | n/a |
 
 # Comments
-[1]: A variant with a `-Hash` post-fix is also provided, which use a `Hash<T>` to calculate the hash values, instead of using a `EqualityComparer<T>`. The hash variant is generally faster than the comparer variant.
+[1]: A variant with a `-Hash` postfix is also provided, which use a `Hash<T>` to calculate the hash values, instead of using a `EqualityComparer<T>`. The hash variant is generally faster than the comparer variant.
 
-[2]: These methods has special treatment for arrays to improve performance, so they won't need to be iterated from the beginning.
+[2]: These methods have special treatment for arrays, which will be iterate from tail to head, in order to improve performance.
 
-[3]: Unlike .NET's `OfType`, ts-linqlite's `ofType` requires the constructor function of target type to be passed in, in order to determine elements' type.
+[3]: Unlike .NET's counter part, ts-linqlite's `ofType` requires the constructor function of target type to be passed in, as well as the generic parameter, in order to determine element's type.
 
 [4]: Due to limitation of implementation, unlike .NET's counter part, `toMap` and `toLookup` accepts only string keys.
 
-[5]: Unlike .NET's Linq API, `all` and `any` also provide element index in the predicate function.
+[5]: Unlike .NET's counter part, `all` and `any` also provide element index in the predicate function.
 
 [6]: Make no sense in Typescript.
 
@@ -85,4 +85,4 @@ ts-linqlite Method | .NET Equivalent | Comments
 
 [8]: These methods return `undefined` when corresponding action fails,  rather than `default(T)` in .NET Linq API.
 
-[9]: This method is added because Javascript's array has it too, although it is denied in .NET Framework's `Enumerable` class because [Eric Lippert publicly againsts it](https://blogs.msdn.microsoft.com/ericlippert/2009/05/18/foreach-vs-foreach/).
+[9]: This method is added because Javascript's array has it too, although it is not existed in .NET Framework's `Enumerable` class and [opposed by Eric Lippert](https://blogs.msdn.microsoft.com/ericlippert/2009/05/18/foreach-vs-foreach/).
