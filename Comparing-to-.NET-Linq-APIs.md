@@ -1,6 +1,6 @@
-# .NET Linq APIs #
+# Query Expressions #
 
-.NET Linq Method | overload | ts-linqlite Equivalent | Comments
+.NET Linq Method | Overload | ts-linqlite Equivalent | Comments
 -----------------|----------|------------------------|----------------------------
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__1_System_Collections_Generic_IEnumerable___0__System_Func___0___0___0__) |  | `aggregate`
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__2_System_Collections_Generic_IEnumerable___0____1_System_Func___1___0___1__) | with seed | `aggregateWithSeed`
@@ -59,6 +59,12 @@
 [`Union`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Union__1_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___0__) | +1 overload  | `union`
 [`Where`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Where__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) | +1 overload  | `where`
 [`Zip`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Zip__3_System_Collections_Generic_IEnumerable___0__System_Collections_Generic_IEnumerable___1__System_Func___0___1___2__) |  | `zip`
+
+# Sequence Generators #
+.NET Linq Method | Overload | ts-linqlite Equivalent | Comments
+-----------------|----------|------------------------|----------------------------
+[`Range`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Range_System_Int32_System_Int32_) | | `ISequence.range` |
+[`Repeat`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Repeat__1___0_System_Int32_) | | `ISequence.repeat` |
 
 # Additional APIs #
 
