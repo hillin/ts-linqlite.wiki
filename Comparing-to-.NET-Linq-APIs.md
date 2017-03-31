@@ -7,7 +7,7 @@
 [`Aggregate`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Aggregate__3_System_Collections_Generic_IEnumerable___0____1_System_Func___1___0___1__System_Func___1___2__) | with seed and result selector | n/a 
 [`All`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_All__1_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Boolean__) |  | `all` | [5]
 [`Any`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Any__1_System_Collections_Generic_IEnumerable___0__) | +1 overload | `any` | [5]
-[`Append`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Append__1_System_Collections_Generic_IEnumerable___0____0_) |  | `append`
+[`Append`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Append__1_System_Collections_Generic_IEnumerable___0____0_) |  | `append` | [10]
 [`AsEnumerable`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_AsEnumerable__1_System_Collections_Generic_IEnumerable___0__) |  | n/a | [6]
 [`Average`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Average_System_Collections_Generic_IEnumerable_System_Decimal__) | +19 overloads | `average`
 [`Cast`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Cast__1_System_Collections_IEnumerable_) |  | `assertType` | [7]
@@ -38,7 +38,7 @@
 [`OfType`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_OfType__1_System_Collections_IEnumerable_) |  | `ofType` | [3]
 [`OrderBy`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_OrderBy__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +1 overload  | `orderBy`
 [`OrderByDescending`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_OrderByDescending__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +1 overload  | `orderByDescending`
-[`Prepend`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Prepend__1_System_Collections_Generic_IEnumerable___0____0_) |  | `prepend`
+[`Prepend`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Prepend__1_System_Collections_Generic_IEnumerable___0____0_) |  | `prepend` | [10]
 [`Reverse`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Reverse__1_System_Collections_Generic_IEnumerable___0__) |  | `reverse`
 [`Select`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_Select__2_System_Collections_Generic_IEnumerable___0__System_Func___0___1__) | +1 overload  | `select`
 [`SelectMany`](https://docs.microsoft.com/en-us/dotnet/core/api/system.linq.enumerable#System_Linq_Enumerable_SelectMany__2_System_Collections_Generic_IEnumerable___0__System_Func___0_System_Collections_Generic_IEnumerable___1___) | +3 overloads | `selectMany`
@@ -92,3 +92,5 @@ ts-linqlite Method | .NET Equivalent | Comments
 [8]: These methods return `undefined` when corresponding action fails,  rather than `default(T)` in .NET Linq API.
 
 [9]: This method is added because Javascript's array has it too, although it is not existed in .NET Framework's `Enumerable` class and [opposed by Eric Lippert](https://blogs.msdn.microsoft.com/ericlippert/2009/05/18/foreach-vs-foreach/).
+
+[10]: Added in .NET Core.
