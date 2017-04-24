@@ -73,6 +73,7 @@ ts-linqlite Method | .NET Equivalent | Comments
 `ISequence<T>.foreach` | [`List<T>.ForEach`](https://docs.microsoft.com/en-us/dotnet/core/api/system.collections.generic.list-1#System_Collections_Generic_List_1_ForEach_System_Action__0__) | [9]
 `withMin` | n/a |
 `withMax` | n/a |
+`allEquals` | n/a |
 
 # Comments
 [1]: A variant with a `-Hash` postfix is also provided, which use a `Hash<T>` to calculate the hash values, instead of using a `EqualityComparer<T>`. The hash variant is generally faster than the comparer variant.
